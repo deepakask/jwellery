@@ -1,0 +1,2164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timeless Jewellery for Every Special Moment | Alankar Jewellers</title>
+    <meta
+      name="description"
+      content="Discover beautifully crafted gold, silver, bridal, and traditional jewellery from your trusted local jeweller."
+    />
+    <style>
+      :root {
+        --gold: #d4af37;
+        --gold-soft: #e6c766;
+        --ivory: #f9f4ea;
+        --ivory-deep: #efe1c8;
+        --maroon: #5b1f27;
+        --maroon-dark: #3d1117;
+        --green: #0d4731;
+        --text-main: #2c2c2c;
+        --text-soft: #69615a;
+        --border-soft: rgba(212, 175, 55, 0.3);
+        --shadow-soft: 0 14px 32px rgba(0, 0, 0, 0.14);
+        --radius-card: 16px;
+        --radius-pill: 999px;
+        --transition-fast: 0.25s ease;
+        --transition-slow: 0.45s ease;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Georgia", "Times New Roman", serif;
+        background: radial-gradient(circle at top left, #fffaf4 0, #f5ebda 40%, #f3e0c4 80%);
+        color: var(--text-main);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      /* Image styles */
+      .hero-image {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+        border-radius: 24px;
+        box-shadow: 0 14px 32px rgba(0, 0, 0, 0.18);
+        margin-bottom: 1.2rem;
+      }
+
+      .collection-img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 12px;
+        margin-bottom: 0.7rem;
+      }
+
+      .bestseller-gallery {
+        display: flex;
+        gap: 0.75rem;
+        margin-top: 1rem;
+      }
+
+      .bestseller-gallery img {
+        flex: 1;
+        height: 90px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button {
+        font-family: inherit;
+      }
+
+      .page {
+        min-height: 100vh;
+      }
+
+      .container {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+      }
+
+      /* Top strip */
+      .top-strip {
+        background: linear-gradient(90deg, var(--maroon), var(--green));
+        color: #fdf7ea;
+        font-size: 0.8rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        padding: 0.4rem 0;
+      }
+
+      .top-strip-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .top-strip span {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+      }
+
+      .top-strip-dot {
+        width: 4px;
+        height: 4px;
+        border-radius: 999px;
+        background: var(--gold-soft);
+      }
+
+      /* Header / Nav */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        backdrop-filter: blur(14px);
+        background: rgba(249, 244, 234, 0.96);
+        border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.9rem 0;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.9rem;
+      }
+
+      .brand-mark {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 1px solid rgba(212, 175, 55, 0.7);
+        background: radial-gradient(circle at 30% 0, #ffffff 0, #f7ebd2 60%, #e3c395 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .brand-initial {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 1.1rem;
+        color: var(--maroon);
+        letter-spacing: 0.06em;
+      }
+
+      .brand-text {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .brand-name {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 1.2rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--maroon);
+      }
+
+      .brand-tagline {
+        font-size: 0.78rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--text-soft);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 1.75rem;
+        font-size: 0.9rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .nav-links a {
+        position: relative;
+        padding-bottom: 0.18rem;
+      }
+
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 1px;
+        background: linear-gradient(90deg, var(--gold-soft), var(--maroon));
+        transition: width var(--transition-fast);
+      }
+
+      .nav-links a:hover::after,
+      .nav-links a.active::after {
+        width: 100%;
+      }
+
+      .nav-cta {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        font-size: 0.85rem;
+      }
+
+      .nav-phone {
+        color: var(--text-soft);
+      }
+
+      .nav-phone strong {
+        color: var(--maroon);
+      }
+
+      .btn {
+        border-radius: var(--radius-pill);
+        border: none;
+        padding: 0.6rem 1.5rem;
+        font-size: 0.9rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.4rem;
+        cursor: pointer;
+        transition: background var(--transition-fast), box-shadow var(--transition-fast),
+          transform var(--transition-fast), color var(--transition-fast);
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, var(--maroon), var(--maroon-dark));
+        color: #fdf7ea;
+        box-shadow: 0 10px 24px rgba(91, 31, 39, 0.5);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 15px 34px rgba(91, 31, 39, 0.65);
+      }
+
+      .btn-outline {
+        background: transparent;
+        border: 1px solid rgba(91, 31, 39, 0.5);
+        color: var(--maroon);
+      }
+
+      .btn-outline:hover {
+        background: rgba(91, 31, 39, 0.06);
+      }
+
+      .icon-circle {
+        width: 20px;
+        height: 20px;
+        border-radius: 999px;
+        border: 1px solid rgba(250, 245, 236, 0.7);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(0, 0, 0, 0.15);
+        font-size: 0.75rem;
+      }
+
+      .nav-toggle {
+        display: none;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        border: 1px solid rgba(91, 31, 39, 0.5);
+        align-items: center;
+        justify-content: center;
+        background: rgba(249, 244, 234, 0.95);
+      }
+
+      .nav-toggle span {
+        width: 18px;
+        height: 2px;
+        background: var(--maroon);
+        position: relative;
+      }
+
+      .nav-toggle span::before,
+      .nav-toggle span::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        width: 18px;
+        height: 2px;
+        background: var(--maroon);
+      }
+
+      .nav-toggle span::before {
+        top: -5px;
+      }
+
+      .nav-toggle span::after {
+        top: 5px;
+      }
+
+      .nav-links-mobile {
+        display: none;
+        flex-direction: column;
+        gap: 0.7rem;
+        padding: 0 0 0.9rem;
+        font-size: 0.85rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .nav-links-mobile a {
+        padding: 0.25rem 0;
+      }
+
+      /* Hero */
+      .hero {
+        padding: 3rem 0 2.6rem;
+      }
+
+      .hero-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+        gap: 2.8rem;
+        align-items: center;
+      }
+
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.35rem 0.8rem;
+        border-radius: var(--radius-pill);
+        background: rgba(255, 255, 255, 0.8);
+        border: 1px solid var(--border-soft);
+        font-size: 0.75rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--text-soft);
+        margin-bottom: 0.9rem;
+      }
+
+      .hero-badge-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: radial-gradient(circle at 40% 0, #fff7d4 0, #e4c278 60%, #b88a22 100%);
+      }
+
+      .hero-title {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: clamp(2.4rem, 3.2vw, 3.1rem);
+        line-height: 1.15;
+        color: var(--maroon);
+        margin-bottom: 1rem;
+      }
+
+      .hero-title span {
+        background: linear-gradient(120deg, var(--gold), var(--maroon));
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+
+      .hero-subtitle {
+        font-size: 1rem;
+        color: var(--text-soft);
+        max-width: 34rem;
+        margin-bottom: 1.4rem;
+      }
+
+      .hero-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.1rem;
+        font-size: 0.9rem;
+        color: var(--text-soft);
+        margin-bottom: 1.4rem;
+      }
+
+      .hero-meta span {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+      }
+
+      .hero-meta-dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 999px;
+        border: 1px solid var(--gold-soft);
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.9rem;
+        margin-bottom: 1.4rem;
+      }
+
+      .hero-assurance {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.1rem;
+        font-size: 0.88rem;
+        color: var(--text-soft);
+      }
+
+      .hero-assurance span {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+      }
+
+      .hero-assurance span::before {
+        content: "✓";
+        font-size: 0.85rem;
+        color: var(--maroon);
+      }
+
+      .hero-visual {
+        position: relative;
+      }
+
+      .hero-card {
+        border-radius: 24px;
+        background: radial-gradient(circle at top left, #fff9ed 0, #f3e1c6 50%, #e4c49c 100%);
+        box-shadow: var(--shadow-soft);
+        padding: 1.4rem 1.4rem 1.6rem;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.4), rgba(243, 226, 199, 0.5), rgba(91, 31, 39, 0.35));
+        mix-blend-mode: soft-light;
+        opacity: 0.8;
+      }
+
+      .hero-card-inner {
+        position: relative;
+        z-index: 1;
+      }
+
+      .hero-photo-placeholder {
+        border-radius: 18px;
+        border: 1px solid rgba(255, 255, 255, 0.7);
+        padding: 1.3rem;
+        background: radial-gradient(circle at 10% 0, #fffdf6 0, #f7e7cf 50%, #e4c49c 100%);
+        text-align: center;
+      }
+
+      .hero-photo-title {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 1.1rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--maroon);
+        margin-bottom: 0.5rem;
+      }
+
+      .hero-photo-sub {
+        font-size: 0.9rem;
+        color: var(--text-soft);
+        margin-bottom: 0.6rem;
+      }
+
+      .hero-photo-line {
+        width: 40%;
+        height: 1px;
+        margin: 0.4rem auto 0.6rem;
+        background: linear-gradient(90deg, transparent, rgba(91, 31, 39, 0.7), transparent);
+      }
+
+      .hero-photo-note {
+        font-size: 0.8rem;
+        color: var(--text-soft);
+      }
+
+      .hero-stats {
+        display: flex;
+        justify-content: space-between;
+        gap: 1.1rem;
+        margin-top: 1.1rem;
+        font-size: 0.8rem;
+        color: var(--text-soft);
+      }
+
+      .hero-stat {
+        flex: 1;
+      }
+
+      .hero-stat-label {
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        font-size: 0.7rem;
+        margin-bottom: 0.1rem;
+      }
+
+      .hero-stat-value {
+        font-family: "Playfair Display", "Georgia", serif;
+        color: var(--maroon);
+      }
+
+      .hero-stat small {
+        font-size: 0.7rem;
+      }
+
+      /* Sections */
+      section {
+        padding: 2.6rem 0 2.3rem;
+      }
+
+      .section-heading {
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+
+      .section-kicker {
+        font-size: 0.8rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--text-soft);
+        margin-bottom: 0.5rem;
+      }
+
+      .section-title {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 1.6rem;
+        color: var(--maroon);
+      }
+
+      .section-subtitle {
+        font-size: 0.95rem;
+        color: var(--text-soft);
+        max-width: 32rem;
+        margin: 0.5rem auto 0;
+      }
+
+      .section-divider {
+        width: 52px;
+        height: 1px;
+        margin: 1.1rem auto 0;
+        background: linear-gradient(90deg, transparent, rgba(91, 31, 39, 0.9), transparent);
+      }
+
+      /* Collections */
+      .collections {
+        background: radial-gradient(circle at top, #fffaf1 0, #f5ebda 45%, #f3e0c4 100%);
+      }
+
+      .collection-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.4rem;
+      }
+
+      .collection-card {
+        border-radius: var(--radius-card);
+        background: rgba(255, 255, 255, 0.93);
+        border: 1px solid var(--border-soft);
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+        padding: 1.1rem 1.1rem 1.2rem;
+        position: relative;
+        overflow: hidden;
+        transition: transform var(--transition-slow), box-shadow var(--transition-slow),
+          border-color var(--transition-slow);
+      }
+
+      .collection-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at top left, rgba(255, 252, 240, 0.9), transparent 60%);
+        opacity: 0.8;
+        pointer-events: none;
+      }
+
+      .collection-card-inner {
+        position: relative;
+        z-index: 1;
+      }
+
+      .collection-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+        border-color: rgba(212, 175, 55, 0.9);
+      }
+
+      .collection-title {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 1.05rem;
+        color: var(--maroon);
+        margin-bottom: 0.4rem;
+      }
+
+      .collection-text {
+        font-size: 0.9rem;
+        color: var(--text-soft);
+        margin-bottom: 0.7rem;
+      }
+
+      .collection-meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.82rem;
+      }
+
+      .collection-badge {
+        padding: 0.18rem 0.7rem;
+        border-radius: 999px;
+        background: rgba(91, 31, 39, 0.06);
+        border: 1px solid rgba(91, 31, 39, 0.4);
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .collection-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        color: var(--maroon);
+      }
+
+      /* About */
+      .about {
+        background: #fffdf9;
+      }
+
+      .about-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+        gap: 2.3rem;
+        align-items: center;
+      }
+
+      .about-story p + p {
+        margin-top: 0.9rem;
+      }
+
+      .about-story {
+        font-size: 0.95rem;
+        color: var(--text-soft);
+      }
+
+      .about-highlight {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.2rem;
+        margin-top: 1.3rem;
+      }
+
+      .about-highlight-item {
+        font-size: 0.86rem;
+      }
+
+      .about-highlight-label {
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        font-size: 0.78rem;
+        color: var(--text-soft);
+      }
+
+      .about-highlight-value {
+        font-family: "Playfair Display", "Georgia", serif;
+        color: var(--maroon);
+      }
+
+      .about-card {
+        border-radius: 18px;
+        background: radial-gradient(circle at top, #fff7eb 0, #f2e1c7 50%, #f7ecda 100%);
+        border: 1px solid var(--border-soft);
+        box-shadow: var(--shadow-soft);
+        padding: 1.4rem 1.4rem 1.5rem;
+      }
+
+      .about-card-title {
+        font-size: 0.85rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--text-soft);
+        margin-bottom: 0.4rem;
+      }
+
+      .about-card-quote {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 1.1rem;
+        color: var(--maroon);
+        margin-bottom: 0.8rem;
+      }
+
+      .about-card-body {
+        font-size: 0.9rem;
+        color: var(--text-soft);
+        margin-bottom: 0.9rem;
+      }
+
+      .about-card-foot {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.8rem;
+        color: var(--text-soft);
+      }
+
+      .about-card-signature {
+        font-family: "Playfair Display", "Georgia", serif;
+        color: var(--maroon);
+      }
+
+      /* Why choose us */
+      .why {
+        background: radial-gradient(circle at top, #f8f1e4 0, #f2e1c7 50%, #f5ebda 100%);
+      }
+
+      .why-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+        gap: 2.2rem;
+      }
+
+      .why-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.2rem;
+      }
+
+      .why-item {
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.9);
+        border: 1px solid var(--border-soft);
+        padding: 0.9rem;
+        font-size: 0.9rem;
+        color: var(--text-soft);
+      }
+
+      .why-item-title {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 1rem;
+        color: var(--maroon);
+        margin-bottom: 0.3rem;
+      }
+
+      .why-highlight {
+        border-radius: 16px;
+        background: linear-gradient(135deg, var(--maroon), var(--green));
+        color: #fdf7ea;
+        padding: 1.3rem 1.4rem;
+        font-size: 0.9rem;
+      }
+
+      .why-highlight-title {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 1.1rem;
+        margin-bottom: 0.4rem;
+      }
+
+      .why-highlight-meta {
+        margin-top: 0.7rem;
+        font-size: 0.8rem;
+        opacity: 0.9;
+      }
+
+      /* Best sellers / slider */
+      .bestsellers {
+        background: #fffdf9;
+      }
+
+      .bestsellers-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+        gap: 2.2rem;
+        align-items: center;
+      }
+
+      .slider-window {
+        overflow: hidden;
+        border-radius: 18px;
+        border: 1px solid var(--border-soft);
+        box-shadow: var(--shadow-soft);
+      }
+
+      .slider-track {
+        display: flex;
+        transition: transform var(--transition-slow);
+      }
+
+      .slide {
+        min-width: 100%;
+        background: radial-gradient(circle at top, #fff9ec 0, #f3e1c6 50%, #e5c59f 100%);
+        padding: 1.4rem 1.5rem 1.5rem;
+      }
+
+      .slide-tag {
+        font-size: 0.78rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--maroon);
+        margin-bottom: 0.4rem;
+      }
+
+      .slide-title {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 1.1rem;
+        color: var(--maroon);
+        margin-bottom: 0.4rem;
+      }
+
+      .slide-desc {
+        font-size: 0.9rem;
+        color: var(--text-soft);
+        margin-bottom: 0.7rem;
+      }
+
+      .slide-meta {
+        font-size: 0.82rem;
+      }
+
+      .slider-controls {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 0.8rem;
+        font-size: 0.8rem;
+        color: var(--text-soft);
+      }
+
+      .slider-buttons {
+        display: flex;
+        gap: 0.5rem;
+      }
+
+      .slider-btn {
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        border: 1px solid rgba(91, 31, 39, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.95);
+        cursor: pointer;
+      }
+
+      .bestsellers-copy {
+        font-size: 0.94rem;
+        color: var(--text-soft);
+      }
+
+      .bestsellers-copy p + p {
+        margin-top: 0.8rem;
+      }
+
+      .bestsellers-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.6rem 1.2rem;
+        margin-top: 1rem;
+        font-size: 0.88rem;
+      }
+
+      .bestsellers-list span {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+      }
+
+      .bestsellers-list span::before {
+        content: "•";
+        color: var(--maroon);
+      }
+
+      /* Testimonials */
+      .testimonials {
+        background: radial-gradient(circle at top, #f8f1e4 0, #f2e1c7 50%, #f5ebda 100%);
+      }
+
+      .testimonial-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.3rem;
+      }
+
+      .testimonial-card {
+        border-radius: 16px;
+        border: 1px solid var(--border-soft);
+        background: rgba(255, 255, 255, 0.96);
+        padding: 1rem 1rem 1.1rem;
+        font-size: 0.9rem;
+        color: var(--text-soft);
+        position: relative;
+      }
+
+      .testimonial-card::before {
+        content: "“";
+        position: absolute;
+        right: 10px;
+        top: -8px;
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 3rem;
+        color: #f2e1c7;
+      }
+
+      .testimonial-author {
+        margin-top: 0.7rem;
+        font-weight: 600;
+        color: var(--maroon);
+      }
+
+      .testimonial-meta {
+        font-size: 0.8rem;
+      }
+
+      /* Offer */
+      .offer {
+        background: linear-gradient(135deg, var(--maroon), var(--green));
+        color: #fdf7ea;
+      }
+
+      .offer-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+        gap: 2rem;
+        align-items: center;
+        font-size: 0.9rem;
+      }
+
+      .offer-title {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 1.3rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .offer-highlight {
+        margin-top: 0.7rem;
+        display: grid;
+        gap: 0.3rem;
+      }
+
+      .offer-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.7rem;
+        justify-content: flex-end;
+      }
+
+      .btn-offer {
+        border-radius: var(--radius-pill);
+        border: none;
+        padding: 0.5rem 1.3rem;
+        font-size: 0.88rem;
+        cursor: pointer;
+      }
+
+      .btn-offer-primary {
+        background: #fdf7ea;
+        color: var(--maroon);
+      }
+
+      .btn-offer-outline {
+        background: transparent;
+        border: 1px solid rgba(253, 247, 234, 0.8);
+        color: #fdf7ea;
+      }
+
+      /* Contact */
+      .contact {
+        background: #fffdf9;
+      }
+
+      .contact-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+        gap: 2.2rem;
+      }
+
+      .contact-card,
+      .contact-form-card {
+        border-radius: 18px;
+        border: 1px solid var(--border-soft);
+        background: rgba(255, 255, 255, 0.97);
+        padding: 1.3rem 1.4rem 1.4rem;
+      }
+
+      .contact-card h3,
+      .contact-form-card h3 {
+        font-family: "Playfair Display", "Georgia", serif;
+        font-size: 1.1rem;
+        color: var(--maroon);
+        margin-bottom: 0.5rem;
+      }
+
+      .contact-details {
+        font-size: 0.9rem;
+        color: var(--text-soft);
+      }
+
+      .contact-details p + p {
+        margin-top: 0.4rem;
+      }
+
+      .contact-details strong {
+        color: var(--maroon);
+      }
+
+      .contact-map {
+        margin-top: 0.8rem;
+        padding: 0.7rem;
+        border-radius: 14px;
+        border: 1px dashed var(--border-soft);
+        background: radial-gradient(circle at top, #fff9ed 0, #f3e2c7 50%, #e4c49c 100%);
+        font-size: 0.8rem;
+        color: var(--maroon);
+      }
+
+      .contact-actions {
+        margin-top: 0.9rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+      }
+
+      .btn-contact {
+        border-radius: var(--radius-pill);
+        border: 1px solid rgba(91, 31, 39, 0.6);
+        background: rgba(91, 31, 39, 0.04);
+        padding: 0.45rem 1.1rem;
+        font-size: 0.88rem;
+        cursor: pointer;
+      }
+
+      .btn-contact-primary {
+        background: linear-gradient(135deg, var(--maroon), var(--maroon-dark));
+        border: none;
+        color: #fdf7ea;
+      }
+
+      .contact-form-card p {
+        font-size: 0.86rem;
+        color: var(--text-soft);
+        margin-bottom: 0.8rem;
+      }
+
+      .form-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 0.8rem;
+        margin-bottom: 0.8rem;
+      }
+
+      .form-group {
+        font-size: 0.8rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.16rem;
+      }
+
+      .form-group label {
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        color: var(--text-soft);
+      }
+
+      .form-group input,
+      .form-group textarea,
+      .form-group select {
+        border-radius: 12px;
+        border: 1px solid var(--border-soft);
+        padding: 0.48rem 0.6rem;
+        font-family: inherit;
+        font-size: 0.9rem;
+        background: rgba(255, 255, 255, 0.98);
+        color: var(--text-main);
+      }
+
+      .form-group textarea {
+        resize: vertical;
+        min-height: 70px;
+      }
+
+      .form-group input:focus,
+      .form-group textarea:focus,
+      .form-group select:focus {
+        outline: none;
+        border-color: var(--gold);
+        box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.5);
+      }
+
+      .form-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.9rem;
+        margin-top: 0.6rem;
+        font-size: 0.78rem;
+        color: var(--text-soft);
+      }
+
+      .form-status {
+        min-height: 1rem;
+      }
+
+      /* Footer */
+      footer {
+        background: #201410;
+        color: #fdf7ea;
+        padding: 1.8rem 0 1.2rem;
+      }
+
+      .footer-top {
+        display: grid;
+        grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, 0.9fr));
+        gap: 1.6rem;
+        font-size: 0.86rem;
+      }
+
+      .footer-brand p + p {
+        margin-top: 0.5rem;
+      }
+
+      .footer-heading {
+        font-size: 0.82rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        margin-bottom: 0.4rem;
+      }
+
+      .footer-links,
+      .footer-contact {
+        list-style: none;
+        display: grid;
+        gap: 0.3rem;
+      }
+
+      .footer-links a {
+        color: rgba(253, 247, 234, 0.8);
+      }
+
+      .footer-links a:hover {
+        color: #ffffff;
+      }
+
+      .footer-bottom {
+        margin-top: 1.1rem;
+        padding-top: 0.8rem;
+        border-top: 1px solid rgba(253, 247, 234, 0.2);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.8rem;
+        font-size: 0.78rem;
+        color: rgba(253, 247, 234, 0.8);
+        flex-wrap: wrap;
+      }
+
+      .footer-social {
+        display: flex;
+        align-items: center;
+        gap: 0.7rem;
+      }
+
+      .footer-social a {
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        border: 1px solid rgba(253, 247, 234, 0.6);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.75rem;
+      }
+
+      /* Mobile sticky bar */
+      .mobile-bottom-bar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 0.5rem 1rem 0.6rem;
+        background: rgba(32, 20, 16, 0.97);
+        color: #fdf7ea;
+        display: none;
+        z-index: 50;
+        box-shadow: 0 -12px 26px rgba(0, 0, 0, 0.5);
+      }
+
+      .mobile-bottom-inner {
+        max-width: 1120px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.7rem;
+      }
+
+      .mobile-bottom-title {
+        font-size: 0.8rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .mobile-bottom-actions {
+        display: flex;
+        flex: 1;
+        justify-content: flex-end;
+        gap: 0.5rem;
+      }
+
+      .mobile-bottom-btn {
+        flex: 1;
+        max-width: 110px;
+        border-radius: var(--radius-pill);
+        border: 1px solid rgba(253, 247, 234, 0.85);
+        background: rgba(253, 247, 234, 0.1);
+        color: #fdf7ea;
+        font-size: 0.8rem;
+        padding: 0.4rem 0.65rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.3rem;
+      }
+
+      .mobile-bottom-btn.primary {
+        background: #fdf7ea;
+        color: #201410;
+      }
+
+      /* Scroll reveal */
+      .reveal {
+        opacity: 0;
+        transform: translateY(16px);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+      }
+
+      .reveal-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Responsive */
+      @media (max-width: 992px) {
+        .nav-links {
+          display: none;
+        }
+
+        .nav-cta {
+          display: none;
+        }
+
+        .nav-toggle {
+          display: inline-flex;
+        }
+
+        .hero-inner {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 2.2rem;
+        }
+
+        .hero-visual {
+          order: -1;
+        }
+
+        .collection-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .about-layout,
+        .why-grid,
+        .bestsellers-layout,
+        .offer-inner,
+        .contact-layout {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .footer-top {
+          grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .top-strip-inner {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .hero {
+          padding-top: 2.2rem;
+        }
+
+        .collection-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .why-list {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .testimonial-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .form-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .footer-top {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .footer-bottom {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .mobile-bottom-bar {
+          display: block;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .hero-title {
+          font-size: 2.2rem;
+        }
+
+        .hero-actions {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <!-- Top strip -->
+      <div class="top-strip">
+        <div class="container top-strip-inner">
+          <span>
+            <span class="top-strip-dot"></span>
+            Trusted local family jeweller since 1985
+          </span>
+          <span>Certified purity · Fair pricing · Wedding & festive collections</span>
+        </div>
+      </div>
+
+      <!-- Header -->
+      <header>
+        <div class="container nav">
+          <a href="#home" class="brand">
+            <div class="brand-mark">
+              <div class="brand-initial">SJ</div>
+            </div>
+            <div class="brand-text">
+              <div class="brand-name">Alankar Jewellers</div>
+              <div class="brand-tagline">Timeless Craftsmanship</div>
+            </div>
+          </a>
+          <nav class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#collections">Collections</a>
+            <a href="#about">About Us</a>
+            <a href="#why">Why Choose Us</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <div class="nav-cta">
+            <div class="nav-phone">
+              Call us:
+              <strong>098070 28751</strong>
+            </div>
+            <button class="btn btn-primary" data-call>
+              <span class="icon-circle">☎</span>
+              Call Now
+            </button>
+          </div>
+          <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+          </button>
+        </div>
+        <div class="container nav-links-mobile">
+          <a href="#home">Home</a>
+          <a href="#collections">Collections</a>
+          <a href="#about">About Us</a>
+          <a href="#why">Why Choose Us</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </header>
+
+      <!-- Hero -->
+      <main id="home">
+        <section class="hero">
+          <div class="container hero-inner">
+            <div class="hero-visual reveal">
+              <!-- Hero jewellery image: replace src with your own or licensed image -->
+              <img
+                src="images/hero-bridal-set.jpg"
+                alt="Elegant bridal gold necklace and earrings set"
+                class="hero-image"
+              />
+            </div>
+            <div class="hero-copy reveal">
+              <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                <span>Gold, silver, bridal & daily wear</span>
+              </div>
+              <h1 class="hero-title">
+                Timeless Jewellery for
+                <span>Every Special Moment</span>
+              </h1>
+              <p class="hero-subtitle">
+                Discover beautifully crafted gold, silver, bridal, and traditional jewellery from your trusted local
+                jeweller – perfect for weddings, gifting, and everyday elegance.
+              </p>
+              <div class="hero-meta">
+                <span>
+                  <span class="hero-meta-dot"></span>
+                  Hallmarked gold & certified purity
+                </span>
+                <span>
+                  <span class="hero-meta-dot"></span>
+                  Transparent pricing & fair making charges
+                </span>
+                <span>
+                  <span class="hero-meta-dot"></span>
+                  Custom designs for weddings & festivals
+                </span>
+              </div>
+              <div class="hero-actions">
+                <button class="btn btn-primary" data-scroll="#collections">
+                  <span>View Collection</span>
+                  <span class="icon-circle">↓</span>
+                </button>
+                <button class="btn btn-outline" data-scroll="#contact">
+                  Visit Store
+                </button>
+                <button class="btn btn-outline" data-whatsapp>
+                  <span class="icon-circle">✆</span>
+                  WhatsApp
+                </button>
+              </div>
+              <div class="hero-assurance">
+                <span>Trusted by local families for generations</span>
+                <span>Wedding & festive jewellery specialists</span>
+                <span>Easy exchange & buy-back</span>
+              </div>
+            </div>
+            <div class="hero-visual reveal">
+              <div class="hero-card">
+                <div class="hero-card-inner">
+                  <div class="hero-photo-placeholder">
+                    <div class="hero-photo-title">Signature Bridal Collection</div>
+                    <div class="hero-photo-sub">Premium gold & traditional designs</div>
+                    <div class="hero-photo-line"></div>
+                    <div class="hero-photo-note">
+                      Styled for weddings, family functions, and festive occasions – handcrafted with care.
+                    </div>
+                  </div>
+                  <div class="hero-stats">
+                    <div class="hero-stat">
+                      <div class="hero-stat-label">Years of Trust</div>
+                      <div class="hero-stat-value">35+</div>
+                      <small>Serving local families</small>
+                    </div>
+                    <div class="hero-stat">
+                      <div class="hero-stat-label">Purity</div>
+                      <div class="hero-stat-value">916 / 22K</div>
+                      <small>Hallmarked gold</small>
+                    </div>
+                    <div class="hero-stat">
+                      <div class="hero-stat-label">Happy Customers</div>
+                      <div class="hero-stat-value">4.9★</div>
+                      <small>Based on local reviews</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Collections -->
+        <section id="collections" class="collections">
+          <div class="container">
+            <div class="section-heading reveal">
+              <div class="section-kicker">Featured Collections</div>
+              <h2 class="section-title">Jewellery for every occasion</h2>
+              <p class="section-subtitle">
+                From everyday elegance to bridal grandeur, explore collections crafted with purity, care, and timeless
+                design.
+              </p>
+              <div class="section-divider"></div>
+            </div>
+            <div class="collection-grid">
+              <article class="collection-card reveal">
+                <img
+                  src="images/gold-necklace.jpg"
+                  alt="Gold necklace from our collection"
+                  class="collection-img"
+                />
+                <div class="collection-card-inner">
+                  <h3 class="collection-title">Gold Jewellery</h3>
+                  <p class="collection-text">
+                    22K hallmarked necklaces, bangles, earrings, and sets in classic and contemporary designs.
+                  </p>
+                  <div class="collection-meta">
+                    <span class="collection-badge">916 Purity</span>
+                    <button class="collection-link" data-scroll="#contact">
+                      Ask price →
+                    </button>
+                  </div>
+                </div>
+              </article>
+              <article class="collection-card reveal">
+                <img
+                  src="images/silver-set.jpg"
+                  alt="Silver jewellery set"
+                  class="collection-img"
+                />
+                <div class="collection-card-inner">
+                  <h3 class="collection-title">Silver Jewellery</h3>
+                  <p class="collection-text">
+                    Elegant silver anklets, toe rings, chains, and gifting pieces suitable for all ages.
+                  </p>
+                  <div class="collection-meta">
+                    <span class="collection-badge">925 Silver</span>
+                    <button class="collection-link" data-scroll="#contact">
+                      View designs →
+                    </button>
+                  </div>
+                </div>
+              </article>
+              <article class="collection-card reveal">
+                <img
+                  src="images/bridal-collection.jpg"
+                  alt="Bridal jewellery set for weddings"
+                  class="collection-img"
+                />
+                <div class="collection-card-inner">
+                  <h3 class="collection-title">Bridal Collection</h3>
+                  <p class="collection-text">
+                    Complete bridal sets with matching necklaces, earrings, maang tikka, and bangles for your big day.
+                  </p>
+                  <div class="collection-meta">
+                    <span class="collection-badge">Wedding</span>
+                    <button class="collection-link" data-scroll="#contact">
+                      Book a visit →
+                    </button>
+                  </div>
+                </div>
+              </article>
+              <article class="collection-card reveal">
+                <img
+                  src="images/traditional-necklace.jpg"
+                  alt="Traditional temple-style gold necklace"
+                  class="collection-img"
+                />
+                <div class="collection-card-inner">
+                  <h3 class="collection-title">Traditional Jewellery</h3>
+                  <p class="collection-text">
+                    Temple-inspired and heritage designs ideal for festivals, poojas, and family celebrations.
+                  </p>
+                  <div class="collection-meta">
+                    <span class="collection-badge">Festive</span>
+                    <button class="collection-link" data-scroll="#contact">
+                      Ask details →
+                    </button>
+                  </div>
+                </div>
+              </article>
+              <article class="collection-card reveal">
+                <img
+                  src="images/daily-wear.jpg"
+                  alt="Lightweight daily wear jewellery"
+                  class="collection-img"
+                />
+                <div class="collection-card-inner">
+                  <h3 class="collection-title">Daily Wear</h3>
+                  <p class="collection-text">
+                    Lightweight chains, studs, and rings crafted for comfortable daily wear and thoughtful gifting.
+                  </p>
+                  <div class="collection-meta">
+                    <span class="collection-badge">Everyday</span>
+                    <button class="collection-link" data-scroll="#contact">
+                      See range →
+                    </button>
+                  </div>
+                </div>
+              </article>
+              <article class="collection-card reveal">
+                <img
+                  src="images/rings-bangles.jpg"
+                  alt="Gold rings and bangles"
+                  class="collection-img"
+                />
+                <div class="collection-card-inner">
+                  <h3 class="collection-title">Rings & Bangles</h3>
+                  <p class="collection-text">
+                    Engagement rings, couple bands, and bangles in all sizes – including designs for kids.
+                  </p>
+                  <div class="collection-meta">
+                    <span class="collection-badge">Gifting</span>
+                    <button class="collection-link" data-scroll="#contact">
+                      Ask size →
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="about">
+          <div class="container">
+            <div class="section-heading reveal">
+              <div class="section-kicker">About the Shop</div>
+              <h2 class="section-title">A trusted family jeweller in your town</h2>
+              <div class="section-divider"></div>
+            </div>
+            <div class="about-layout">
+              <div class="about-story reveal">
+                <p>
+                  Alankar Jewellers is a family-run jewellery house built on trust, transparency, and traditional values. For
+                  over three decades, we have been part of our customers’ most special moments – from engagement rings
+                  and wedding sets to festive gifts and everyday essentials.
+                </p>
+                <p>
+                  Every piece in our collection is carefully crafted to balance purity, design, and value. We believe
+                  jewellery should feel personal, comfortable to wear, and worthy of being passed down to the next
+                  generation.
+                </p>
+                <p>
+                  Whether you are planning a wedding, a family function, or a simple gift, our experienced team is here
+                  to guide you with patience and care.
+                </p>
+                <div class="about-highlight">
+                  <div class="about-highlight-item">
+                    <div class="about-highlight-label">Years in Service</div>
+                    <div class="about-highlight-value">Serving since 1985</div>
+                  </div>
+                  <div class="about-highlight-item">
+                    <div class="about-highlight-label">Customers</div>
+                    <div class="about-highlight-value">Thousands of happy families</div>
+                  </div>
+                  <div class="about-highlight-item">
+                    <div class="about-highlight-label">Location</div>
+                    <div class="about-highlight-value">Heart of your local market</div>
+                  </div>
+                </div>
+              </div>
+              <aside class="about-card reveal">
+                <div class="about-card-title">Our family promise</div>
+                <div class="about-card-quote">“Purity, fairness, and care in every visit.”</div>
+                <div class="about-card-body">
+                  We treat every customer like family. That means honest guidance, clear explanations, and no pressure
+                  to buy. You will always know the purity, weight, and pricing of your jewellery before you decide.
+                </div>
+                <div class="about-card-foot">
+                  <div class="about-card-signature">– The Alankar Jewellers Family</div>
+                  <div>Hallmarked & certified jewellery · Transparent making charges</div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <!-- Why choose us -->
+        <section id="why" class="why">
+          <div class="container">
+            <div class="section-heading reveal">
+              <div class="section-kicker">Why Choose Us</div>
+              <h2 class="section-title">Craftsmanship you can trust</h2>
+              <p class="section-subtitle">
+                We focus on what matters most to families – purity, fair pricing, and friendly guidance.
+              </p>
+              <div class="section-divider"></div>
+            </div>
+            <div class="why-grid">
+              <div class="why-list">
+                <div class="why-item reveal">
+                  <h3 class="why-item-title">Trusted by local families</h3>
+                  <p>Generations of customers rely on us for weddings, festivals, and special occasions.</p>
+                </div>
+                <div class="why-item reveal">
+                  <h3 class="why-item-title">Certified purity</h3>
+                  <p>Hallmarked gold, certified silver, and clear details on every purchase.</p>
+                </div>
+                <div class="why-item reveal">
+                  <h3 class="why-item-title">Custom designs</h3>
+                  <p>Bring your ideas or old jewellery – we help design something uniquely yours.</p>
+                </div>
+                <div class="why-item reveal">
+                  <h3 class="why-item-title">Fair pricing</h3>
+                  <p>Transparent making charges and honest recommendations that respect your budget.</p>
+                </div>
+              </div>
+              <div class="why-highlight reveal">
+                <div class="why-highlight-title">Wedding & festive collections, made simple</div>
+                <p>
+                  We curate complete bridal sets, coordinate jewellery for family members, and suggest designs suited to
+                  your style and budget – making your shopping experience warm, easy, and memorable.
+                </p>
+                <div class="why-highlight-meta">
+                  Bridal sets & matching family jewellery · Easy upgrade & exchange options · Gentle guidance for
+                  first-time buyers
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Best sellers / New arrivals -->
+        <section class="bestsellers">
+          <div class="container">
+            <div class="section-heading reveal">
+              <div class="section-kicker">Best Sellers & New Arrivals</div>
+              <h2 class="section-title">Pieces our customers love</h2>
+              <div class="section-divider"></div>
+            </div>
+            <div class="bestsellers-layout">
+              <div class="slider reveal">
+                <div class="slider-window">
+                  <div class="slider-track">
+                    <article class="slide">
+                      <div class="slide-tag">New Arrival</div>
+                      <h3 class="slide-title">Lightweight daily-wear chains</h3>
+                      <p class="slide-desc">
+                        Delicate 22K chains that are comfortable for everyday wear – perfect for work, college, and
+                        gifting.
+                      </p>
+                      <div class="slide-meta">
+                        Available in multiple lengths and patterns. Ask price over WhatsApp or visit the store to try
+                        them on.
+                      </div>
+                    </article>
+                    <article class="slide">
+                      <div class="slide-tag">Best Seller</div>
+                      <h3 class="slide-title">Bridal gold set with bangles</h3>
+                      <p class="slide-desc">
+                        A complete bridal look with matching necklace, earrings, maang tikka, and bangles – crafted for
+                        graceful brides.
+                      </p>
+                      <div class="slide-meta">
+                        Includes fitting and styling guidance. Book a visit for a personalised bridal consultation.
+                      </div>
+                    </article>
+                    <article class="slide">
+                      <div class="slide-tag">Customer Favourite</div>
+                      <h3 class="slide-title">Temple-inspired antique necklace</h3>
+                      <p class="slide-desc">
+                        Traditional designs with rich antique finish, perfect for festivals, poojas, and family
+                        functions.
+                      </p>
+                      <div class="slide-meta">
+                        Limited festive collection – check availability and reserve your design in advance.
+                      </div>
+                    </article>
+                  </div>
+                </div>
+                <div class="slider-controls">
+                  <div>Slide <span class="slider-index">1</span> of 3</div>
+                  <div class="slider-buttons">
+                    <button class="slider-btn slider-prev" aria-label="Previous">‹</button>
+                    <button class="slider-btn slider-next" aria-label="Next">›</button>
+                  </div>
+                </div>
+              </div>
+              <div class="bestsellers-copy reveal">
+                <p>
+                  We regularly introduce new designs based on the latest trends and customer feedback – while keeping
+                  the heart of traditional jewellery alive.
+                </p>
+                <p>
+                  Visit our store to explore new arrivals in person, try them on, and receive personalised suggestions
+                  based on your occasion and budget.
+                </p>
+                <div class="bestseller-gallery">
+                  <!-- Replace these with your own photo files or licensed images -->
+                  <img src="images/gallery-1.jpg" alt="Gold bridal necklace set" />
+                  <img src="images/gallery-2.jpg" alt="Temple jewellery set" />
+                  <img src="images/gallery-3.jpg" alt="Everyday gold necklace" />
+                </div>
+                <div class="bestsellers-list">
+                  <span>Lightweight daily-wear jewellery</span>
+                  <span>Office & minimal style pieces</span>
+                  <span>Bridal & engagement specials</span>
+                  <span>Custom design & rework options</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="testimonials">
+          <div class="container">
+            <div class="section-heading reveal">
+              <div class="section-kicker">Customer Testimonials</div>
+              <h2 class="section-title">Stories from our happy families</h2>
+              <div class="section-divider"></div>
+            </div>
+            <div class="testimonial-grid">
+              <article class="testimonial-card reveal">
+                <p>
+                  “We bought all our daughter’s wedding jewellery from Alankar Jewellers. They patiently guided us, explained
+                  pricing clearly, and delivered on time. The compliments have not stopped!”
+                </p>
+                <div class="testimonial-author">Mehta Family</div>
+                <div class="testimonial-meta">Wedding collection · Local resident</div>
+              </article>
+              <article class="testimonial-card reveal">
+                <p>
+                  “I trust them completely for purity and fair pricing. Even for small purchases, they treat you with
+                  the same warmth and respect.”
+                </p>
+                <div class="testimonial-author">Priya Sharma</div>
+                <div class="testimonial-meta">Regular customer · Daily wear & gifts</div>
+              </article>
+              <article class="testimonial-card reveal">
+                <p>
+                  “Their team helped us redesign old family jewellery into modern pieces while keeping the emotional
+                  value intact. The result was beautiful and within our budget.”
+                </p>
+                <div class="testimonial-author">Kumar Family</div>
+                <div class="testimonial-meta">Custom design · Heirloom rework</div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Offer banner -->
+        <section class="offer">
+          <div class="container offer-inner">
+            <div>
+              <div class="offer-title">Festive & wedding season offer</div>
+              <p>
+                Book your bridal or festive jewellery in advance and enjoy special making charges and exclusive designs
+                for early bookings.
+              </p>
+              <div class="offer-highlight">
+                <span>Special making charges for bridal sets</span>
+                <span>Additional benefits on jewellery exchange</span>
+                <span>Complimentary cleaning for existing customers</span>
+              </div>
+            </div>
+            <div class="offer-actions">
+              <button class="btn-offer btn-offer-primary" data-scroll="#contact">Book a visit</button>
+              <button class="btn-offer btn-offer-outline" data-whatsapp>Ask offer details on WhatsApp</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact / Visit -->
+        <section id="contact" class="contact">
+          <div class="container">
+            <div class="section-heading reveal">
+              <div class="section-kicker">Visit & Contact</div>
+              <h2 class="section-title">We’d love to welcome you</h2>
+              <div class="section-divider"></div>
+            </div>
+            <div class="contact-layout">
+              <div class="contact-card reveal">
+                <h3>Store address & timings</h3>
+                <div class="contact-details">
+                  <p>
+                    <strong>Alankar Jewellers</strong><br />
+                    Samrat Nagar Ward No. 9,<br />
+                    opp. Sahara India Bank,<br />
+                    Harraiya 272155
+                  </p>
+                  <p>
+                    <strong>Phone:</strong>
+                    098070 28751<br />
+                    <strong>WhatsApp:</strong>
+                    098070 28751
+                  </p>
+                  <p>
+                    <strong>Opening hours:</strong><br />
+                    Monday – Sunday: 10:30 AM – 8:30 PM
+                  </p>
+                </div>
+                <div class="contact-map">
+                  Map placeholder – Embed your Google Map here to help customers easily find your store location.
+                </div>
+                <div class="contact-actions">
+                  <button class="btn-contact btn-contact-primary" data-directions>Get directions</button>
+                  <button class="btn-contact" data-call>Call now</button>
+                  <button class="btn-contact" data-whatsapp>WhatsApp us</button>
+                </div>
+              </div>
+              <div class="contact-form-card reveal">
+                <h3>Ask price or book a visit</h3>
+                <p>
+                  Share your details and we’ll get back with pricing, availability, or appointment confirmation within
+                  working hours.
+                </p>
+                <form id="inquiry-form">
+                  <div class="form-grid">
+                    <div class="form-group">
+                      <label for="name">Full Name</label>
+                      <input type="text" id="name" name="name" required placeholder="Your name" />
+                    </div>
+                    <div class="form-group">
+                      <label for="phone">Phone / WhatsApp</label>
+                      <input type="tel" id="phone" name="phone" required placeholder="Your mobile number" />
+                    </div>
+                    <div class="form-group">
+                      <label for="interest">Interested In</label>
+                      <select id="interest" name="interest">
+                        <option value="gold">Gold jewellery</option>
+                        <option value="silver">Silver jewellery</option>
+                        <option value="bridal">Bridal collection</option>
+                        <option value="daily-wear">Daily wear</option>
+                        <option value="custom-design">Custom design / rework</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="visit">Preferred Visit</label>
+                      <input type="text" id="visit" name="visit" placeholder="Day & time (optional)" />
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="message">Message / Details</label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      placeholder="Share any specific design, budget, or occasion details."
+                    ></textarea>
+                  </div>
+                  <div class="form-footer">
+                    <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+                    <div class="form-status" id="form-status"></div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer>
+        <div class="container">
+          <div class="footer-top">
+            <div class="footer-brand">
+              <div class="brand-name">Alankar Jewellers</div>
+              <p>
+                A warm, welcoming jewellery house in your town, trusted by local families for weddings, festivals, and
+                everyday moments.
+              </p>
+              <p>Hallmarked gold, certified silver, and fair pricing – always.</p>
+            </div>
+            <div>
+              <div class="footer-heading">Quick Links</div>
+              <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#why">Why Choose Us</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="footer-heading">Contact</div>
+              <ul class="footer-contact">
+                <li><strong>Phone:</strong> 098070 28751</li>
+                <li><strong>WhatsApp:</strong> 098070 28751</li>
+                <li><strong>Address:</strong> Samrat Nagar Ward No. 9, opp. Sahara India Bank, Harraiya 272155</li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <div>© 2026 Alankar Jewellers. All rights reserved.</div>
+            <div class="footer-social">
+              <span>Connect:</span>
+              <a href="#" aria-label="Instagram">I</a>
+              <a href="#" aria-label="Facebook">F</a>
+              <a href="#" aria-label="WhatsApp">W</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Sticky mobile bar -->
+      <div class="mobile-bottom-bar">
+        <div class="mobile-bottom-inner">
+          <div class="mobile-bottom-title">Need help choosing?</div>
+          <div class="mobile-bottom-actions">
+            <button class="mobile-bottom-btn primary" data-call>☎ Call</button>
+            <button class="mobile-bottom-btn" data-whatsapp>✆ WhatsApp</button>
+            <button class="mobile-bottom-btn" data-directions>➤ Map</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Smooth scrolling
+      document.querySelectorAll("[data-scroll]").forEach((btn) => {
+        btn.addEventListener("click", (event) => {
+          const target = btn.getAttribute("data-scroll");
+          if (target && document.querySelector(target)) {
+            event.preventDefault();
+            document.querySelector(target).scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      // Mobile nav
+      const navToggle = document.querySelector(".nav-toggle");
+      const navMobile = document.querySelector(".nav-links-mobile");
+
+      if (navToggle && navMobile) {
+        navToggle.addEventListener("click", () => {
+          navMobile.style.display = navMobile.style.display === "flex" ? "none" : "flex";
+        });
+      }
+
+      // Active nav link on scroll
+      const sections = document.querySelectorAll("main section[id]");
+      const navLinks = document.querySelectorAll(".nav-links a");
+
+      function updateNavActive() {
+        let currentId = "";
+        const scrollPos = window.scrollY + 120;
+        sections.forEach((section) => {
+          if (section.offsetTop <= scrollPos && section.offsetTop + section.offsetHeight > scrollPos) {
+            currentId = section.id;
+          }
+        });
+        if (currentId) {
+          navLinks.forEach((link) => {
+            if (link.getAttribute("href") === `#${currentId}`) {
+              link.classList.add("active");
+            } else {
+              link.classList.remove("active");
+            }
+          });
+        }
+      }
+
+      window.addEventListener("scroll", updateNavActive);
+      updateNavActive();
+
+      // Scroll reveal
+      const revealElements = document.querySelectorAll(".reveal");
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("reveal-visible");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+
+      revealElements.forEach((el) => revealObserver.observe(el));
+
+      // Slider
+      const sliderTrack = document.querySelector(".slider-track");
+      const slides = document.querySelectorAll(".slide");
+      const prevBtn = document.querySelector(".slider-prev");
+      const nextBtn = document.querySelector(".slider-next");
+      const indexLabel = document.querySelector(".slider-index");
+      let currentSlide = 0;
+
+      function updateSlider() {
+        if (!sliderTrack) return;
+        const slideWidth = sliderTrack.clientWidth;
+        sliderTrack.style.transform = `translateX(-${currentSlide * slideWidth}px)`;
+        if (indexLabel) indexLabel.textContent = currentSlide + 1;
+      }
+
+      if (prevBtn && nextBtn && slides.length) {
+        prevBtn.addEventListener("click", () => {
+          currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+          updateSlider();
+        });
+        nextBtn.addEventListener("click", () => {
+          currentSlide = (currentSlide + 1) % slides.length;
+          updateSlider();
+        });
+
+        window.addEventListener("resize", updateSlider);
+        window.addEventListener("load", updateSlider);
+      }
+
+      // Call, WhatsApp, Directions
+      function handleCall() {
+        window.location.href = "tel:+919807028751";
+      }
+
+      function handleWhatsApp() {
+        const phone = "919807028751";
+        const message = encodeURIComponent(
+          "Hello Alankar Jewellers, I would like to know more about your jewellery."
+        );
+        window.open(`https://wa.me/${phone}?text=${message}`, "_blank");
+      }
+
+      function handleDirections() {
+        const query = encodeURIComponent("Alankar Jewellers, Samrat Nagar Ward No. 9, opp. Sahara India Bank, Harraiya 272155");
+        window.open(`https://www.google.com/maps/search/?api=1&query=${query}`, "_blank");
+      }
+
+      document.querySelectorAll("[data-call]").forEach((el) => el.addEventListener("click", handleCall));
+      document.querySelectorAll("[data-whatsapp]").forEach((el) => el.addEventListener("click", handleWhatsApp));
+      document.querySelectorAll("[data-directions]").forEach((el) => el.addEventListener("click", handleDirections));
+
+      // Inquiry form (front-end only)
+      const inquiryForm = document.getElementById("inquiry-form");
+      const formStatus = document.getElementById("form-status");
+
+      if (inquiryForm && formStatus) {
+        inquiryForm.addEventListener("submit", (event) => {
+          event.preventDefault();
+          const formData = new FormData(inquiryForm);
+          const name = formData.get("name");
+          const phone = formData.get("phone");
+
+          if (!name || !phone) {
+            formStatus.textContent = "Please fill in your name and phone number.";
+            formStatus.style.color = "#b3261e";
+            return;
+          }
+
+          formStatus.textContent =
+            "Thank you! We have received your details. Our team will contact you shortly.";
+          formStatus.style.color = "#0d4731";
+          inquiryForm.reset();
+        });
+      }
+    </script>
+  </body>
+</html>
